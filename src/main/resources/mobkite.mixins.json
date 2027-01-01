@@ -1,0 +1,2 @@
+{ "required": true, "package": "dev.mobkite.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["KeyboardInputMixin"], "injectors": { "defaultRequire": 1 } }

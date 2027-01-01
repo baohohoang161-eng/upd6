@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "mobkite",
+  "version": "1.5.1",
+  "name": "AnnaAntiMobs",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.mobkite.MobKite"] },
+  "mixins": ["mobkite.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*" }
+}
